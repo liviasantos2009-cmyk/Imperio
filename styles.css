@@ -305,16 +305,77 @@ header {
 
 .banner__image {
     min-height: 200px;
-    background-image: url("assents/banner.jpg");
+    background-image: url("banner1.png");
     background-position: center center;
     background-size: cover;
     background-repeat: no-repeat;
+}
+
+.banner__content .section__description {
+    margin-block: 1rem 4rem;
 }
 
 .banner__content {
     padding-block: 2rem 5rem;
     padding-inline: 1rem;
     border-top: 2px solid rgb(0, 0, 0, 0.05);
+}
+
+.banner__flex {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.banner__card {
+    flex: 1;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.banner__card img {
+    max-width: 50px;
+    margin-inline: auto;
+    margin-bottom: 1rem;
+}
+
+.banner__card h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    text-align: center;
+}
+
+.subscribe__content{
+    padding: 5rem 1rem;
+    background-color: var(#fde6f2);
+}
+
+.subscribe__content .section__description {
+    margin-block: 1rem 2rem;
+    max-width: 600px;
+    margin-inline: auto;
+}
+
+.subscribe__content form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem 2rem;
+    flex-direction: column;
+}
+
+.subscribe__content input {
+    width: 100%;
+    max-width: 400px;
+    padding: calc(1rem - 2px);
+    font-size: 1rem;
+    color: var(--text-dark);
+    background-color:transparent;
+    outline: none;
+    border: 1px solid var(--text-dark);
+    border-radius: 5px;
 }
 
 @media (width > 540px) {
@@ -324,6 +385,14 @@ header {
 
     .discover__card img {
         height: 300px;
+    }
+
+    .banner__image {
+        min-height: 300px;
+    }
+
+    .subscribe__content form {
+        flex-direction: row;
     }
 }
 
@@ -401,7 +470,7 @@ header {
         minmax(0, calc(var(--max-width) / 2))
         minmax(0, calc(var(--max-width) / 2))
         minmax(0, 1fr);
-       align-items:center ;
+       align-items:center;
     }
 
     .header__image {
@@ -451,10 +520,38 @@ header {
     .discover__card__content :is(h4, .section__description, h3, .discover__card__btn) {
         text-align: left;
     }
+
+    .banner {
+        grid-template-columns: 
+        minmax(0, 1fr)
+        minmax(0, calc(var(--max-width) / 2))
+        minmax(0, calc(var(--max-width) / 2))
+        minmax(0, 1fr);
+       align-items:center;
+    }
+
+    .banner__image{
+        grid-column: 3/5;
+        min-height: 100%;
+    }
+
+    .banner__content {
+        grid-area: 1/2/2/3;
+        padding-block: 2rem; 
+        padding-inline: 1rem 2rem;   
+    }
+
+    .banner__content :is(.section__header, .section__description) {
+        text-align: left;
+    }
 }
 
 @media (width > 1024px) {
     .popular__grid {
         gap: 2rem;
+    }
+
+    .discover__card {
+        gap: 4rem;
     }
 }

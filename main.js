@@ -30,6 +30,7 @@ scrollReveal().reveal("header__content h1", {
     ...scrollRevealOpition,
     delay: 500,
 });
+
 scrollReveal().reveal("header__content .section__description", {
     ...scrollRevealOpition,
     delay: 500,
@@ -71,4 +72,28 @@ scrollReveal().reveal(".discover__card__content h3", {
 scrollReveal().reveal(".discover__card__btn", {
     ...scrollRevealOpition,
     delay:2000,
+});
+scrollReveal().reveal(".banner__content .section__header", {
+    ...scrollRevealOpition,
+});
+scrollReveal().reveal(".banner__content .section__description", {
+    ...scrollRevealOpition,
+    delay:500,
+});
+scrollReveal().reveal(".banner__card", {
+    ...scrollRevealOpition,
+    delay: 1000,
+    interval: 500,
+});
+
+scrollReveal().reveal(".subscribe__content .section__header", {
+    ...scrollRevealOpition,
+});
+scrollReveal().reveal(".subscribe__content .section__description", {
+    ...scrollRevealOpition,
+    delay:500,
+});
+scrollReveal().reveal(".subscribe__content form", {
+    ...scrollRevealOpition,
+    delay:1000,
 });
