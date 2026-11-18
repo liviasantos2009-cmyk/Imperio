@@ -96,12 +96,19 @@ cartItems.addEventListener("click", (event) => {
 document.getElementById("checkout-btn").addEventListener("click", () => {
     const count = Object.values(cart).reduce((sum, qty) => sum + qty, 0);
     if (!count) return;
-    const orderNumber = String(Date.now()).slice(-6);
-    document.getElementById("order-message").textContent = `Seu pedido #${orderNumber} foi registrado com ${count} ${count === 1 ? "item" : "itens"}, no total de ${document.getElementById("cart-total").textContent}.`;
-    cart = {};
-    renderCart();
-    cartDialog.close();
-    orderDialog.showModal();
+    if (!window.db?.ready) { alert(window.db?.message || "Supabase ainda não está configurado."); return; }
+    window.db.client.auth.getUser().then(async ({ data: { user } }) => {
+        if (!user) { window.location.href = "login.html?next=index.html"; return; }
+        const items = Object.entries(cart).map(([id, qty]) => ({ id, qty }));
+        const { data, error } = await window.db.client.rpc("place_order", { p_items: items });
+        if (error) { alert(`Não foi possível registrar o pedido: ${error.message}`); return; }
+        const order = data[0];
+        document.getElementById("order-message").textContent = `Seu pedido #${order.order_id} foi registrado com ${count} ${count === 1 ? "item" : "itens"}, no total de ${money.format(order.order_total)}.`;
+        cart = {};
+        renderCart();
+        cartDialog.close();
+        orderDialog.showModal();
+    });
 });
 document.querySelector("[data-close-order]").addEventListener("click", () => orderDialog.close());
 orderDialog.addEventListener("click", (event) => { if (event.target === orderDialog) orderDialog.close(); });
@@ -114,6 +121,13 @@ newsletterForm?.addEventListener("submit", (event) => {
 
     const email = new FormData(newsletterForm).get("email").trim().toLowerCase();
     const feedback = document.getElementById("newsletter-feedback");
+    if (!window.db?.ready) { feedback.textContent = window.db?.message || "Supabase ainda não está configurado."; return; }
+    window.db.client.from("newsletter_subscribers").insert({ email }).then(({ error }) => {
+        if (error?.code === "23505") feedback.textContent = "Este e-mail já está cadastrado.";
+        else if (error) feedback.textContent = `Não foi possível registrar: ${error.message}`;
+        else { feedback.textContent = "Inscrição registrada. Obrigado por acompanhar o The Beef House!"; newsletterForm.reset(); }
+    });
+    /*
     try {
         const savedEmails = JSON.parse(localStorage.getItem("the-beef-house-newsletter") || "[]");
         const subscribers = Array.isArray(savedEmails) ? savedEmails : [];
@@ -128,6 +142,7 @@ newsletterForm?.addEventListener("submit", (event) => {
     } catch {
         feedback.textContent = "Não foi possível registrar sua inscrição neste navegador.";
     }
+    */
 });
 
 const scrollRevealOpition = {

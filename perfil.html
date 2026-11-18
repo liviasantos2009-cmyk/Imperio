@@ -37,10 +37,15 @@
                 <p class="profile-feedback" id="profile-feedback" role="status" aria-live="polite"></p>
                 <button class="btn profile-save" type="submit"><i class="ri-save-line" aria-hidden="true"></i> Salvar perfil</button>
             </form>
-            <p class="profile-storage-note"><i class="ri-lock-line" aria-hidden="true"></i> Seus dados ficam salvos neste navegador.</p>
+            <p class="profile-storage-note"><i class="ri-lock-line" aria-hidden="true"></i> Seus dados são sincronizados com segurança na sua conta.</p>
+            <button class="btn" id="signout-btn" type="button">Sair da conta</button>
         </section>
     </main>
     <footer class="profile-footer">The Beef House <span>•</span> Obrigado por fazer parte da nossa casa.</footer>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="supabase-client.js"></script>
     <script src="perfil.js"></script>
+    <script>document.getElementById("signout-btn").addEventListener("click", async()=>{await window.db?.client?.auth.signOut(); location.href="index.html";});</script>
 </body>
 </html>

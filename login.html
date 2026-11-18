@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar | The Beef House</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="perfil.css">
+  <style>
+    .auth-card{max-width:520px;margin:8vh auto;padding:2.5rem;background:#fff;border-radius:24px;box-shadow:0 18px 60px #321b111c}.auth-card h1{margin:1rem 0}.auth-card label{display:block;margin:1rem 0 .35rem}.auth-card input{width:100%;padding:.9rem;border:1px solid #ddd;border-radius:10px}.auth-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1rem}.auth-feedback{min-height:2rem}.auth-back{display:inline-block;margin:1rem}
+  </style>
+</head><body class="profile-page">
+  <a class="auth-back" href="index.html">← Voltar à loja</a>
+  <main class="auth-card"><a href="index.html" class="logo">The Beef<span> House</span></a><h1>Acesse sua conta</h1>
+    <form id="auth-form"><label for="auth-email">E-mail</label><input id="auth-email" name="email" type="email" autocomplete="email" required>
+      <label for="auth-password">Senha</label><input id="auth-password" name="password" type="password" autocomplete="current-password" minlength="6" required>
+      <label for="auth-name">Nome (para criar conta)</label><input id="auth-name" name="name" type="text" autocomplete="name">
+      <p class="auth-feedback" id="auth-feedback" role="status" aria-live="polite"></p>
+      <div class="auth-actions"><button class="btn" type="submit" data-action="login">Entrar</button><button class="btn" type="button" data-action="signup">Criar conta</button><button class="btn" type="button" data-action="reset">Recuperar senha</button></div>
+    </form>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="supabase-client.js"></script><script src="login.js"></script>
+</body></html>
