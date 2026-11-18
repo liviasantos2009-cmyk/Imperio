@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+     <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+<link rel="stylesheet" href="styles.css" />
+
+        <title>The Beef House</title>
+    </head>
+    <body>
+        <nav>
+            <div class="nav__header">
+                <div class="nav__logo">
+                    <a href="#" class="logo">The Beef<span> House</span></a>
+                </div>
+                <div class="nav__menu__btn" id="menu-btn">
+                    <i class="ri-menu-3-line"></i>
+                </div>
+            </div>
+            <ul class="nav__links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#categorias">Categorias</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+            <div class="nav__btns">
+                <button class="btn cart-toggle" id="cart-toggle" type="button" aria-label="Abrir carrinho" aria-haspopup="dialog" aria-controls="cart-dialog"><i class="ri-shopping-cart-2-line" aria-hidden="true"></i><span class="cart-count" id="cart-count" aria-live="polite">0</span></button>
+                <a class="btn" href="perfil.html" aria-label="Ver meu perfil" title="Meu perfil"><i class="ri-user-3-line" aria-hidden="true"></i></a>
+            </div>
+        </nav>
+
+       <nav> 
+       <header id="Home">
+            <div class="header__image">
+                <img src="logoencima.jpg" alt="header" />
+            </div>
+            <div class="header__content">
+                <h1>BEM VINDO AO <span>THE BEEF</span> HOUSE</h1>
+                <p class="section__description">
+                    Carnes nobres e selecionadas feitas para levar alegria a cada corte.
+                    Bem-vindo à sua verdadeira escapada do sabor!
+                </p>
+                <div class="header__btn">
+                    <button class="btn">Agendar agora</button>
+                </div>
+                <ul class="socials">
+                    <li>
+                        <a href="#" data-business-contact="instagram" aria-label="Instagram do The Beef House"><i class="ri-instagram-fill" aria-hidden="true"></i></a>
+                    </li>
+                    <li>
+                        <a href="#" data-business-contact="whatsapp" aria-label="WhatsApp do The Beef House"><i class="ri-whatsapp-line" aria-hidden="true"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </header>
+       </nav>
+
+        <section class="section__container popular__container" id="menu">
+            <h2 class="section__header">Churrascos Mais Populares</h2>
+            <div class="popular__grid">
+                <div class="popular__card">
+                    <img src="picanha-grill.png" alt="popular">
+                    <div class="popular__card__conteiner popular__card__content">
+                        <h4>Picanha</h4>
+                        <h3>R$ 54,00</h3><button class="btn add-to-cart" type="button" data-product-id="picanha">Adicionar à sacola</button>
+                    </div>
+                </div>
+                <div class="popular__card">
+                    <img src="alcatra.png" alt="popular">
+                    <div class="popular__card__conteiner popular__card__content">
+                        <h4>Alcatra</h4>
+                        <h3>R$ 45,00</h3><button class="btn add-to-cart" type="button" data-product-id="alcatra">Adicionar à sacola</button>
+                    </div>
+                </div>
+                <div class="popular__card">
+                    <img src="contrafile.png" alt="popular">
+                    <div class="popular__card__conteiner popular__card__content">
+                        <h4>ContraFilé</h4>
+                        <h3>R$ 50,00</h3><button class="btn add-to-cart" type="button" data-product-id="contrafile">Adicionar à sacola</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section__container discover__container" id="categorias">
+            <h2 class="section__header">Pratos Mais Vendidos</h2>
+            <p class="section__desccription">
+                Descubra os favoritos do público! Estes cortes são adorados por todos e tornaram-se as escolhas preferidas graças aos seus sabores irresistíveis e seus pontos perfeitos.
+            </p>
+            <div class="discover__grid">
+                <div class="discover__card">
+                    <img src="picanhamolhos.jpg" alt="discover" />
+                    <div class="discover__card__conteiner">
+                        <h4>Tábua Suprema da Brasa</h4>
+                        <p class="section__description">
+                            Delicie-se com o sabor irresistível da nossa Picanha ao Molho. Suculenta e macia, preparada no ponto ideal, ela é servida com um molho especial que realça o sabor marcante da carne, proporcionando uma combinação perfeita entre suculência, tempero e sofisticação. Uma experiência irresistível para os amantes de um bom churrasco no nosso rodízio!
+                        </p>
+                        <h3>
+                            R$ 45,00 <span><s>R$ 54,99</s></span>
+                        </h3>
+                        <div class="discover__card__btn">
+                            <button class="btn add-to-cart" type="button" data-product-id="tabua">Adicionar à sacola</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="discover__card">
+                    <img src="picanha_completo-removebg-preview.png" alt="discover" />
+                    <div class="discover__card__conteiner">
+                        <h4>Combo Espetinho Supremo</h4>
+                        <p class="section__description">
+                            Saboreie o nosso Combo Espetinho Supremo! Uma deliciosa seleção de espetinhos suculentos de carne e frango, acompanhados de farofa, vinagrete e molho especial, proporcionando uma combinação irresistível de sabor e tradição na brasa.
+                        </p>
+                        <h3>
+                            R$ 55,00 <span><s>R$ 65,00</s></span>
+                        </h3>
+                        <div class="discover__card__btn">
+                            <button class="btn add-to-cart" type="button" data-product-id="combo">Adicionar à sacola</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="discover__card">
+                    <img src="2.png" alt="discover" />
+                    <div class="discover__card__conteiner">
+                        <h4>Festival de Picanha na Chapa</h4>
+                        <p class="section__description">
+                            Delicie-se com nossa suculenta picanha grelhada na chapa, acompanhada de batatas fritas crocantes, arroz soltinho, farofa temperada e vinagrete fresco. Uma combinação irresistível de sabores para tornar sua experiência ainda mais especial! 
+                        </p>
+                        <h3>
+                            R$ 49,99 <span><s>R$ 59,99</s></span>
+                        </h3>
+                        <div class="discover__card__btn">
+                            <button class="btn add-to-cart" type="button" data-product-id="festival">Adicionar à sacola</button>
+                        </div>
+                    </div>
+            </div>
+        </section>
+
+        <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+            <div class="cart-panel">
+                <div class="cart-heading"><div><p class="cart-eyebrow">THE BEEF HOUSE</p><h2 id="cart-title">Sua sacola</h2></div><button class="cart-close" type="button" data-close-cart aria-label="Fechar carrinho"><i class="ri-close-line" aria-hidden="true"></i></button></div>
+                <div class="cart-items" id="cart-items"></div>
+                <div class="cart-empty" id="cart-empty"><i class="ri-shopping-bag-3-line" aria-hidden="true"></i><p>Sua sacola está vazia.</p><span>Escolha seus favoritos e adicione por aqui.</span></div>
+                <div class="cart-summary" id="cart-summary" hidden><div><span>Subtotal</span><strong id="cart-subtotal">R$ 0,00</strong></div><div class="cart-total"><span>Total</span><strong id="cart-total">R$ 0,00</strong></div><p>Entrega e demais taxas serão combinadas após a confirmação.</p><button class="btn checkout-btn" id="checkout-btn" type="button">Finalizar pedido</button></div>
+            </div>
+        </dialog>
+        <dialog class="order-dialog" id="order-dialog" aria-labelledby="order-title">
+            <div class="order-confirmation"><i class="ri-checkbox-circle-line" aria-hidden="true"></i><p class="cart-eyebrow">PEDIDO RECEBIDO</p><h2 id="order-title">Obrigado pela preferência!</h2><p id="order-message">Seu pedido foi registrado.</p><button class="btn" type="button" data-close-order>Continuar explorando</button></div>
+        </dialog>
+
+        <section class="banner">
+            <div class="banner__image"></div>
+            <div class="banner__content">
+                <h2 class="section__header">
+                    Saborear um rodízio de churrasco irresistível por um preço que cabe no seu bolso.
+                </h2>
+                <p class="section__description">
+                    Mime-se com um rodízio de churrasco irresistível sem gastar muito! Saboreie carnes suculentas, cortes especiais e acompanhamentos deliciosos, com qualidade e sabor de dar água na boca a um preço que vale cada mordida!
+                </p>
+                <div class="banner__flex">
+                    <a class="banner__card service-card" href="#" data-service-message="Olá! Gostaria de informações sobre o aluguel de mesas. Poderiam me informar disponibilidade e valores?">
+                        <img src="mesas2.png" alt="">
+                        <h4>Aluguel de mesas</h4>
+                        <p>Consulte disponibilidade e valores para o seu evento.</p>
+                        <span>Consultar pelo WhatsApp <i class="ri-arrow-right-line" aria-hidden="true"></i></span>
+                    </a>
+                    <a class="banner__card service-card" href="#" data-service-message="Olá! Gostaria de fazer um pedido para retirada com embalagem para viagem. Poderiam me atender?">
+                        <img src="embalagem-removebg-preview.png" alt="">
+                        <h4>Embalagem para viagem</h4>
+                        <p>Peça para retirar e leve seu pedido com praticidade.</p>
+                        <span>Fazer pedido <i class="ri-arrow-right-line" aria-hidden="true"></i></span>
+                    </a>
+                    <a class="banner__card service-card" href="#" data-service-message="Olá! Gostaria de solicitar uma entrega. Poderiam me informar a área atendida e o prazo?">
+                        <img src="entraga-removebg-preview.png" alt="">
+                        <h4>Entrega rápida</h4>
+                        <p>Consulte a área de entrega e o prazo para o seu endereço.</p>
+                        <span>Solicitar entrega <i class="ri-arrow-right-line" aria-hidden="true"></i></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section__container subscribe__container" id="contact">
+            <div class="subscribe__content">
+                <h2 class="section__header">Inscreva-se para receber novidades</h2>
+                <p class="section__description">
+                    Fique por dentro das últimas novidades, promoções e ofertas exclusivas do The Beef House. Inscreva-se agora para receber atualizações diretamente na sua caixa de entrada e não perder nenhuma oportunidade de saborear o melhor churrasco/rodízio da cidade!
+                </p>
+                <form id="newsletter-form">
+                    <label class="visually-hidden" for="newsletter-email">Seu e-mail</label>
+                    <input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="Digite seu e-mail" required />
+                    <button class="btn" type="submit">Quero receber novidades</button>
+                </form>
+                <p class="newsletter-feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
+                <p class="newsletter-note">Você poderá cancelar o recebimento quando quiser.</p>
+            </div>
+        </section>
+
+        <footer>
+            <div class="section__container footer__container">
+                <div class="footer__col">
+                    <a href="" class="logo">The Beef<span> House</span></a>
+                </div>
+                <div class="footer__col">
+                    <ul class="footer__links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#categorias">Categorias</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col" id="contato">
+                    <ul class="socials">
+                    <li>
+                        <a href="#" data-business-contact="instagram" aria-label="Instagram do The Beef House"><i class="ri-instagram-fill" aria-hidden="true"></i></a>
+                    </li>
+                    <li>
+                        <a href="#" data-business-contact="whatsapp" aria-label="WhatsApp do The Beef House"><i class="ri-whatsapp-line" aria-hidden="true"></i></a>
+                    </li>
+                </ul>
+                </div>
+            </div>
+            <div class="footer__bar">
+                Copyright © 2026 The Beef House. Todos os direitos reservados.
+            </div>
+        </footer>
+        
+        <script src="https://unpkg.com/scrollreveal"></script>
+        <script src="business-links.js"></script>
+        <script src="main.js"></script>
+    </body>
+</html>

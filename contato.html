@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato com o The Beef House.">
+    <title>Contato | The Beef House</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="contato.css">
+</head>
+<body class="contact-page">
+    <nav class="contact-nav">
+        <a href="index.html" class="logo">The Beef<span> House</span></a>
+        <a class="contact-back" href="index.html"><i class="ri-arrow-left-line" aria-hidden="true"></i> Voltar ao início</a>
+    </nav>
+
+    <main>
+        <section class="contact-hero">
+            <p class="contact-kicker">ESTAMOS AQUI PARA VOCÊ</p>
+            <h1>Fale com o <span>The Beef House</span></h1>
+            <p>Envie sua dúvida, sugestão ou mensagem. Nossa equipe terá prazer em atender você.</p>
+        </section>
+
+        <section class="contact-layout" aria-label="Canais de contato">
+            <div class="contact-card contact-form-card">
+                <h2>Envie uma mensagem</h2>
+                <p>Preencha os dados e continue a conversa pelo WhatsApp.</p>
+                <form id="contact-form">
+                    <label for="contact-name">Nome</label>
+                    <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Como podemos chamar você?" required>
+
+                    <label for="contact-email">E-mail</label>
+                    <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com" required>
+
+                    <label for="contact-phone">Telefone</label>
+                    <input id="contact-phone" name="phone" type="tel" autocomplete="tel" placeholder="(00) 00000-0000" required>
+
+                    <label for="contact-message">Mensagem</label>
+                    <textarea id="contact-message" name="message" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+
+                    <button class="btn contact-submit" type="submit"><i class="ri-send-plane-line" aria-hidden="true"></i> Enviar mensagem</button>
+                    <p class="contact-feedback" id="contact-feedback" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+
+            <aside class="contact-side">
+                <section class="contact-card info-card">
+                    <h2>Informações</h2>
+                    <div class="contact-info-row"><span class="contact-icon"><i class="ri-time-line" aria-hidden="true"></i></span><div><h3>Atendimento</h3><p>Das 7h às 22h</p></div></div>
+                    <div class="contact-info-row"><span class="contact-icon"><i class="ri-map-pin-line" aria-hidden="true"></i></span><div><h3>Endereço</h3><p>Cohab, Francisco Macedo</p></div></div>
+                    <div class="contact-info-row"><span class="contact-icon"><i class="ri-phone-line" aria-hidden="true"></i></span><div><h3>Telefone</h3><p>+55 (89) 99405-1826</p></div></div>
+                    <div class="contact-social-actions">
+                        <a class="btn whatsapp-button" id="whatsapp-link" data-business-contact="whatsapp" href="#"><i class="ri-whatsapp-line" aria-hidden="true"></i> Falar pelo WhatsApp</a>
+                        <a class="btn instagram-button" data-business-contact="instagram" href="#"><i class="ri-instagram-fill" aria-hidden="true"></i> Instagram da loja</a>
+                    </div>
+                    <p class="contact-channel-note">Mensagens do formulário abrem no WhatsApp para você revisar e enviar.</p>
+                </section>
+
+                <section class="contact-card location-card">
+                    <div><span class="contact-kicker">VENHA NOS VISITAR</span><h2>Localização</h2><p>Estamos na Cohab, em Francisco Macedo.</p></div>
+                    <div class="map-placeholder"><i class="ri-map-2-line" aria-hidden="true"></i><span>Mapa do restaurante</span></div>
+                    <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Cohab%2C+Francisco+Macedo" target="_blank" rel="noopener noreferrer">Abrir localização no mapa <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                </section>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="contact-footer">The Beef House <span>•</span> Esperamos você!</footer>
+    <script src="business-links.js"></script>
+    <script src="contato.js"></script>
+</body>
+</html>
