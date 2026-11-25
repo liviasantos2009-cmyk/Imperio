@@ -114,6 +114,34 @@ document.querySelector("[data-close-order]").addEventListener("click", () => ord
 orderDialog.addEventListener("click", (event) => { if (event.target === orderDialog) orderDialog.close(); });
 renderCart();
 
+const feedbackForm = document.getElementById("feedback-form");
+feedbackForm?.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (!feedbackForm.reportValidity()) return;
+    const status = document.getElementById("feedback-status");
+    if (!window.db?.ready) {
+        status.textContent = "O envio de avaliações ainda não está disponível. Tente novamente mais tarde.";
+        return;
+    }
+
+    const formData = new FormData(feedbackForm);
+    const rating = Number(formData.get("rating"));
+    const message = String(formData.get("message") || "").trim();
+    const submitButton = feedbackForm.querySelector('button[type="submit"]');
+    submitButton.disabled = true;
+    status.textContent = "Enviando sua avaliação...";
+    try {
+        const { error } = await window.db.client.from("site_feedback").insert({ rating, message });
+        if (error) throw error;
+        status.textContent = "Obrigado! Sua avaliação foi enviada.";
+        feedbackForm.reset();
+    } catch {
+        status.textContent = "Não foi possível enviar agora. Tente novamente mais tarde.";
+    } finally {
+        submitButton.disabled = false;
+    }
+});
+
 const newsletterForm = document.getElementById("newsletter-form");
 newsletterForm?.addEventListener("submit", (event) => {
     event.preventDefault();

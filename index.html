@@ -24,6 +24,7 @@
             <ul class="nav__links" id="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#menu">Menu</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
                 <li><a href="#categorias">Categorias</a></li>
                 <li><a href="contato.html">Contato</a></li>
             </ul>
@@ -45,7 +46,7 @@
                     Bem-vindo à sua verdadeira escapada do sabor!
                 </p>
                 <div class="header__btn">
-                    <button class="btn">Agendar agora</button>
+                    <a class="btn" href="#" data-service-message="Olá! Gostaria de agendar uma visita no The Beef House. Quais dias e horários estão disponíveis?">Agendar agora</a>
                 </div>
                 <ul class="socials">
                     <li>
@@ -82,6 +83,39 @@
                         <h4>ContraFilé</h4>
                         <h3>R$ 50,00</h3><button class="btn add-to-cart" type="button" data-product-id="contrafile">Adicionar à sacola</button>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section__container menu-board" id="cardapio" aria-labelledby="cardapio-title">
+            <div class="menu-board__heading">
+                <p class="menu-board__eyebrow">NA BRASA HOJE</p>
+                <h2 class="section__header" id="cardapio-title">Nosso cardápio</h2>
+                <p class="section__description">Escolha seu corte favorito ou aproveite nossos combos preparados para compartilhar.</p>
+            </div>
+
+            <div class="menu-board__group">
+                <div class="menu-board__group-title"><span class="menu-board__icon"><i class="ri-fire-line" aria-hidden="true"></i></span><div><h3>Cortes selecionados</h3><p>O sabor da brasa em cada pedaço.</p></div></div>
+                <div class="menu-board__grid">
+                    <article class="menu-item"><img src="picanha-grill.png" alt="Picanha grelhada na brasa"><div class="menu-item__body"><div class="menu-item__top"><h4>Picanha</h4><strong>R$ 54,00</strong></div><p>Corte macio e suculento, preparado na brasa.</p><button class="menu-item__add add-to-cart" type="button" data-product-id="picanha">Adicionar <i class="ri-add-line" aria-hidden="true"></i></button></div></article>
+                    <article class="menu-item"><img src="alcatra.png" alt="Alcatra assada"><div class="menu-item__body"><div class="menu-item__top"><h4>Alcatra</h4><strong>R$ 45,00</strong></div><p>Sabor marcante e maciez para aproveitar sem pressa.</p><button class="menu-item__add add-to-cart" type="button" data-product-id="alcatra">Adicionar <i class="ri-add-line" aria-hidden="true"></i></button></div></article>
+                    <article class="menu-item"><img src="contrafile.png" alt="Contra-filé na brasa"><div class="menu-item__body"><div class="menu-item__top"><h4>Contra-filé</h4><strong>R$ 50,00</strong></div><p>Bem dourado por fora e suculento por dentro.</p><button class="menu-item__add add-to-cart" type="button" data-product-id="contrafile">Adicionar <i class="ri-add-line" aria-hidden="true"></i></button></div></article>
+                </div>
+            </div>
+
+            <div class="menu-board__group">
+                <div class="menu-board__group-title"><span class="menu-board__icon"><i class="ri-restaurant-2-line" aria-hidden="true"></i></span><div><h3>Combos do dia</h3><p>Combinações completas para deixar a refeição especial.</p></div></div>
+                <div class="menu-board__grid menu-board__grid--two">
+                    <article class="menu-item"><img src="picanha_completo-removebg-preview.png" alt="Combo de espetinhos com acompanhamentos"><div class="menu-item__body"><div class="menu-item__top"><h4>Combo Espetinho Supremo</h4><strong>R$ 55,00</strong></div><p>Espetinhos de carne e frango com farofa, vinagrete e molho da casa.</p><button class="menu-item__add add-to-cart" type="button" data-product-id="combo">Adicionar <i class="ri-add-line" aria-hidden="true"></i></button></div></article>
+                    <article class="menu-item"><img src="2.png" alt="Picanha na chapa com acompanhamentos"><div class="menu-item__body"><div class="menu-item__top"><h4>Festival de Picanha na Chapa</h4><strong>R$ 49,99</strong></div><p>Picanha na chapa com batatas, arroz, farofa e vinagrete.</p><button class="menu-item__add add-to-cart" type="button" data-product-id="festival">Adicionar <i class="ri-add-line" aria-hidden="true"></i></button></div></article>
+                </div>
+            </div>
+
+            <div class="menu-board__group menu-board__group--promo">
+                <div class="menu-board__group-title"><span class="menu-board__icon"><i class="ri-price-tag-3-line" aria-hidden="true"></i></span><div><h3>Combos em promoção</h3><p>Seus favoritos com preço especial.</p></div></div>
+                <div class="menu-board__grid menu-board__grid--two">
+                    <article class="menu-item menu-item--promo"><span class="menu-item__badge">OFERTA</span><img src="picanhamolhos.jpg" alt="Tábua Suprema da Brasa com picanha ao molho"><div class="menu-item__body"><div class="menu-item__top"><h4>Tábua Suprema da Brasa</h4><strong>R$ 45,00 <s>R$ 54,99</s></strong></div><p>Picanha ao molho especial, macia e preparada no ponto ideal.</p><button class="menu-item__add add-to-cart" type="button" data-product-id="tabua">Adicionar <i class="ri-add-line" aria-hidden="true"></i></button></div></article>
+                    <article class="menu-item menu-item--promo"><span class="menu-item__badge">OFERTA</span><img src="2.png" alt="Festival de picanha na chapa em promoção"><div class="menu-item__body"><div class="menu-item__top"><h4>Festival de Picanha na Chapa</h4><strong>R$ 49,99 <s>R$ 59,99</s></strong></div><p>Picanha grelhada, batatas fritas e acompanhamentos.</p><button class="menu-item__add add-to-cart" type="button" data-product-id="festival">Adicionar <i class="ri-add-line" aria-hidden="true"></i></button></div></article>
                 </div>
             </div>
         </section>
@@ -183,6 +217,30 @@
             </div>
         </section>
 
+        <section class="section__container feedback-section" id="avaliacao">
+            <div class="feedback-card">
+                <p class="feedback-eyebrow">SUA OPINIÃO FAZ A DIFERENÇA</p>
+                <h2 class="section__header">Como foi sua experiência no site?</h2>
+                <p class="section__description">Dê uma nota e conte o que podemos melhorar. Seu comentário ajuda a deixar o The Beef House cada vez melhor.</p>
+                <form id="feedback-form">
+                    <fieldset class="rating-fieldset">
+                        <legend>Sua avaliação</legend>
+                        <div class="rating-options" role="group" aria-label="Avalie de 1 a 5 estrelas">
+                            <input type="radio" id="rating-1" name="rating" value="1" required><label for="rating-1" aria-label="1 estrela">★</label>
+                            <input type="radio" id="rating-2" name="rating" value="2"><label for="rating-2" aria-label="2 estrelas">★</label>
+                            <input type="radio" id="rating-3" name="rating" value="3"><label for="rating-3" aria-label="3 estrelas">★</label>
+                            <input type="radio" id="rating-4" name="rating" value="4"><label for="rating-4" aria-label="4 estrelas">★</label>
+                            <input type="radio" id="rating-5" name="rating" value="5"><label for="rating-5" aria-label="5 estrelas">★</label>
+                        </div>
+                    </fieldset>
+                    <label class="feedback-label" for="feedback-message">O que podemos melhorar?</label>
+                    <textarea id="feedback-message" name="message" rows="4" maxlength="1000" placeholder="Conte sua opinião ou sugestão (opcional)"></textarea>
+                    <button class="btn" type="submit">Enviar avaliação</button>
+                    <p id="feedback-status" class="feedback-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
         <section class="section__container subscribe__container" id="contact">
             <div class="subscribe__content">
                 <h2 class="section__header">Inscreva-se para receber novidades</h2>
@@ -208,7 +266,9 @@
                     <ul class="footer__links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#menu">Menu</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
                 <li><a href="#categorias">Categorias</a></li>
+                <li><a href="#avaliacao">Avaliar o site</a></li>
                 <li><a href="contato.html">Contato</a></li>
                     </ul>
                 </div>

@@ -381,6 +381,25 @@ header {
     background-color: #fde6f2;
 }
 
+.feedback-section { max-width: 850px; }
+.feedback-card { padding: clamp(1.5rem, 5vw, 3.5rem); border: 1px solid #f0e6db; border-radius: 18px; background: linear-gradient(145deg, #fffaf4, #fff); box-shadow: 0 16px 40px rgb(65 44 24 / 8%); }
+.feedback-eyebrow { margin-bottom: .75rem; color: var(--primary-color-dark); font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-align: center; }
+.feedback-card .section__header { font-size: clamp(1.8rem, 5vw, 2.5rem); }
+.feedback-card > .section__description { max-width: 600px; margin: 1rem auto 2rem; }
+.feedback-card form { display: grid; gap: 1rem; max-width: 600px; margin: 0 auto; }
+.rating-fieldset { border: 0; text-align: center; }
+.rating-fieldset legend, .feedback-label { margin-bottom: .5rem; color: var(--text-dark); font-weight: 600; }
+.rating-options { display: flex; justify-content: center; flex-direction: row-reverse; gap: .35rem; }
+.rating-options input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.rating-options label { color: #d6d0c7; font-size: 2.5rem; line-height: 1; cursor: pointer; transition: color .15s, transform .15s; }
+.rating-options label:hover, .rating-options label:hover ~ label, .rating-options input:checked ~ label { color: var(--primary-color); }
+.rating-options label:hover { transform: scale(1.1); }
+.rating-options input:focus-visible + label { outline: 2px solid var(--primary-color-dark); outline-offset: 3px; border-radius: 3px; }
+#feedback-message { width: 100%; resize: vertical; padding: .9rem 1rem; border: 1px solid #d9d2ca; border-radius: 8px; font: inherit; }
+#feedback-message:focus { outline: 2px solid rgb(237 134 19 / 35%); border-color: var(--primary-color); }
+.feedback-card form > .btn { justify-self: center; }
+.feedback-status { min-height: 1.5rem; color: #276b3d; font-weight: 600; text-align: center; }
+
 .subscribe__content .section__description {
     margin-block: 1rem 2rem;
     max-width: 600px;
